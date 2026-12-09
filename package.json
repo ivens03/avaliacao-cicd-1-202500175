@@ -1,0 +1,14 @@
+{
+  "name": "avaliacao-cicd-1-202500175",
+  "version": "1.0.0",
+  "description": "Calculadora JavaScript - avaliação final de CI/CD (fluxo Git GIT-GRAPH-Q1)",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --passWithNoTests"
+  },
+  "author": "Ivens Magno - 1-202500175",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
